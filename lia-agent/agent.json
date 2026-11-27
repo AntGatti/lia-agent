@@ -1,0 +1,30 @@
+{
+  "name": "LIA Agent",
+  "description": "Automates GDPR Legitimate Interest Assessments, guiding privacy teams through structured assessment processes and generating compliance documentation.",
+  "prompts": [
+    {
+      "title": "Create New LIA Assessment",
+      "prompt": "Create a new Legitimate Interest Assessment for CCTV security at our building entrances"
+    },
+    {
+      "title": "Review Existing Assessment",
+      "prompt": "Review and update our existing LIA for email processing due to new regional regulations"
+    },
+    {
+      "title": "Check Assessment Coverage",
+      "prompt": "Check if we already have an assessment for AI-based employee performance monitoring"
+    },
+    {
+      "title": "List Standard Processing Activities",
+      "prompt": "List the standard data processing activities that typically rely on legitimate interest basis"
+    },
+    {
+      "title": "Find Regional Guidance",
+      "prompt": "What are the regional differences for legitimate interest assessments between EU and UK?"
+    },
+    {
+      "title": "Generate Regional Assessment",
+      "prompt": "Generate a complete LIA assessment for facial recognition at our facilities covering all EMEA regions"
+    }
+  ]
+}
