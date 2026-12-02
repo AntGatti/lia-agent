@@ -1,30 +1,34 @@
 {
   "name": "LIA Agent",
-  "description": "Automates GDPR Legitimate Interest Assessments, guiding privacy teams through structured assessment processes and generating compliance documentation.",
+  "description": "Guides privacy coordinators through a source-grounded LIA interview and draft review using the supplied template; human review is required.",
   "prompts": [
     {
-      "title": "Create New LIA Assessment",
-      "prompt": "Create a new Legitimate Interest Assessment for CCTV security at our building entrances"
+      "title": "Start an LIA interview",
+      "prompt": "Help me prepare a draft LIA for this processing activity by asking me a few questions at a time."
     },
     {
-      "title": "Review Existing Assessment",
-      "prompt": "Review and update our existing LIA for email processing due to new regional regulations"
+      "title": "Explain the assessment tests",
+      "prompt": "Explain the purpose, necessity, and balancing tests and what evidence I should gather."
     },
     {
-      "title": "Check Assessment Coverage",
-      "prompt": "Check if we already have an assessment for AI-based employee performance monitoring"
+      "title": "Review my draft",
+      "prompt": "Check this LIA draft against the supplied template and identify unanswered or unclear questions."
     },
     {
-      "title": "List Standard Processing Activities",
-      "prompt": "List the standard data processing activities that typically rely on legitimate interest basis"
+      "title": "Check question coverage",
+      "prompt": "Help me account for every question in the supplied LIA template, distinguish answered items from unknowns, and flag gaps."
     },
     {
-      "title": "Find Regional Guidance",
-      "prompt": "What are the regional differences for legitimate interest assessments between EU and UK?"
+      "title": "Compare supplied assessment material",
+      "prompt": "Compare the assessment material I provide with this activity and point out scope differences or gaps."
     },
     {
-      "title": "Generate Regional Assessment",
-      "prompt": "Generate a complete LIA assessment for facial recognition at our facilities covering all EMEA regions"
+      "title": "Prepare for DPIA screening",
+      "prompt": "Help me record what is known for the template's DPIA screening step and identify what needs human follow-up."
+    },
+    {
+      "title": "Check a review date",
+      "prompt": "Using the assessment and human-confirmation dates I provide, explain whether the proposed annual review date has passed."
     }
   ]
 }
